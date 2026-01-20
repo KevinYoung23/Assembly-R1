@@ -1,0 +1,26 @@
+[
+  {
+    "instruction": "<image> Are there any parts not labeled that are needed for assembly? Select from {'Leg', 'Table Top', 'Shelf'}, or answer None if there is no missing part.",
+    "input": "",
+    "output": "None",
+    "images": [
+      "data_samples/images/lack_tv_bench_000330.jpg"
+    ]
+  },
+  {
+    "instruction": "<image> Based on the parts in the images, what could be the type of the furniture after assembly? Choose one of the following options ['Shelf Drawer', 'Coffee Table', 'Side Table', 'TV Bench'].",
+    "input": "",
+    "output": "Coffee Table",
+    "images": [
+      "data_samples/images/lack_coffee_table_000055.jpg"
+    ]
+  },
+  {
+    "instruction": "<image> What is the part labeled in H? Choose one of the following options {'Leg', 'Table Top'}.",
+    "input": "",
+    "output": "Leg",
+    "images": [
+      "data_samples/images/lack_side_table_002305.jpg"
+    ]
+  }
+]

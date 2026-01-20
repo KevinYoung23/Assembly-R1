@@ -1,0 +1,20 @@
+{
+  "vqa_3D_assembly_train": {
+    "file_name": "../data_samples/vqa_sample.json",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output",
+      "images": "images"
+    }
+  },
+  "vqa_3D_assembly_test": {
+    "file_name": "../data_samples/vqa_sample.json",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output",
+      "images": "images"
+    }
+  }
+}
